@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+savegame.json
+.DS_Store
